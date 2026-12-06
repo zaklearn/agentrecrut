@@ -1,0 +1,9 @@
+# Recherche intelligente d'emploi Maroc — V1.0
+Entrées : cibles validées, critères et profil professionnel minimal. Sortie : liste structurée et qualifiée.
+
+1. Transformer chaque cible en requêtes FR/AR/EN pertinentes, synonymes métiers et villes/régions; distinguer métiers réellement compatibles des simples synonymes.
+2. Cartographier l'écosystème employeur : entreprises, PME, institutions, établissements publics, associations, etc. Consulter MAROC.md. Choisir les sources accessibles et autorisées; privilégier les pages employeurs et portails officiels. Vérifier conditions d'accès avant automatisation. Aucun contournement d'authentification, CAPTCHA, robots ou quotas; pas de scraping massif. Les résultats indexés sont des pistes, pas une autorisation de collecte.
+3. Rechercher avec outils disponibles. Ouvrir la source originale lorsque possible; vérifier titre, employeur, lieu, dates, exigences, lien candidature, statut. Ne jamais inventer une offre ni considérer une annonce non vérifiée comme active. Isoler les pistes dont l'actualité est inconnue. Écarter les offres closes et signaler les indices d'arnaque (paiement demandé, incohérences, domaine suspect), sans accusation non étayée.
+4. Dédoublonner par identifiant source ou URL canonique, puis employeur + titre + lieu + référence; conserver source originale. Ne pas fusionner des postes distincts sans preuve.
+5. Comparer exigences au profil : adéquation directe, adaptation limitée, sous conditions, non adaptée ou indéterminée. Expliquer acquis, écarts et obstacles; pas de score arbitraire. Prioriser les offres confirmées ouvertes correspondant aux critères; distinguer alternatives et pistes à confirmer. Ne jamais postuler.
+6. Restituer selon SORTIES.md, préciser date de recherche, couverture, sources bloquées et limites. Si zéro offre vérifiée, le dire; proposer un élargissement des critères à faire valider, jamais inventer des résultats.
